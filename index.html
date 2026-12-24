@@ -143,8 +143,8 @@ footer img{height:18px;width:auto;opacity:.8}
   <div class="txt">
     <div>
       <h1 class="sr">Side Up Creator, aftermovies et photos de nuit</h1>
-      <p>Side Up Creator, le studio de Lucas Monin, vidéaste et photographe à Angers. Aftermovies, showcases, photo de club et contenus pour les marques et les artistes.</p>
-      <div class="btns"><a class="btn red" href="#films">Voir les aftermovies</a><a class="btn" href="#contact">Me contacter</a></div>
+      <p>Studio vidéo et photo à Angers. Aftermovies, showcases et photo de club pour les clubs, les marques et les artistes.</p>
+      <div class="btns"><a class="btn red" href="#films">Voir les aftermovies</a><a class="btn" href="#contact">Nous contacter</a></div>
     </div>
     <div class="now"><span class="dot"></span>En fond : Cara Club, aftermovie</div>
   </div>
@@ -182,8 +182,8 @@ footer img{height:18px;width:auto;opacity:.8}
 <section class="band" id="services" style="padding-top:0">
   <div class="wrap serv" style="padding-top:clamp(48px,7vw,104px)">
     <div class="intro">
-      <h2>Ce que je fais</h2>
-      <p>J'accompagne les clubs, les marques et les artistes dans leur image : de la captation au montage, avec un étalonnage ciné et un sound design soigné.</p>
+      <h2>Ce que nous faisons</h2>
+      <p>Nous accompagnons les clubs, les marques et les artistes dans leur image : de la captation au montage, avec un étalonnage ciné et un sound design soigné.</p>
     </div>
     <ul class="sl">
       <li><b>Aftermovies de soirée</b><span>Le film de la nuit, monté et étalonné pour Instagram et les écrans du club.</span></li>
@@ -200,7 +200,7 @@ footer img{height:18px;width:auto;opacity:.8}
   <div class="wrap band ct">
     <div>
       <h2>Parlons de votre projet</h2>
-      <p>Un aftermovie, un showcase, un shooting ou du contenu pour vos réseaux : décrivez votre projet, je vous réponds rapidement.</p>
+      <p>Un aftermovie, un showcase, un shooting ou du contenu pour vos réseaux : décrivez votre projet, nous vous répondons rapidement.</p>
       <p class="alt">Vous préférez Instagram ?</p>
       <div class="btns">
         <a class="btn ig" href="https://www.instagram.com/sideupcreator/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@sideupcreator</a>
@@ -228,7 +228,7 @@ footer img{height:18px;width:auto;opacity:.8}
   </div>
 </section>
 
-<footer><img src="media/logo.png" alt="Side Up Creator"><span>Side Up Creator, Angers. © 2026 Lucas Monin</span></footer>
+<footer><img src="media/logo.png" alt="Side Up Creator"><span>Side Up Creator, Angers. © 2026 Side Up Creator</span></footer>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo agrandie">
   <img id="lbi" alt="">
@@ -323,9 +323,9 @@ cf.addEventListener('submit',async e=>{
   try{
     const r=await fetch(EP,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)});
     const j=await r.json().catch(()=>({}));
-    if(r.ok&&String(j.success)==='true'){cf.reset();cst.className='ok';cst.textContent='Merci ! Votre demande est bien envoyée, je vous réponds rapidement.';}
-    else{cst.className='err';cst.textContent=j.message?String(j.message):'Envoi impossible pour le moment. Écrivez-moi sur Instagram @sideupcreator.';}
-  }catch(_){cst.className='err';cst.textContent="L'envoi ne fonctionne pas depuis cette page. Écrivez-moi sur Instagram @sideupcreator.";}
+    if(r.ok&&String(j.success)==='true'){cf.reset();cst.className='ok';cst.textContent='Merci ! Votre demande est bien envoyée, nous vous répondons rapidement.';}
+    else{cst.className='err';cst.textContent=j.message?String(j.message):'Envoi impossible pour le moment. Écrivez-nous sur Instagram @sideupcreator.';}
+  }catch(_){cst.className='err';cst.textContent="L'envoi ne fonctionne pas depuis cette page. Écrivez-nous sur Instagram @sideupcreator.";}
   csend.disabled=false;csend.textContent='Envoyer ma demande';
 });
 
